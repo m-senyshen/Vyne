@@ -1,0 +1,65 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env files
+.env*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+
+# large local data / generated files
+data/processed/
+*.zip
+*.pdf
+# large local data / generated files
+# large local data / generated files
+data/raw/toronto/
+data/3d-toronto/
+data/processed/
+data/toronto/
+public/data/toronto-3d-massing/
+toronto-3d-massing.json
+*.zip
+*.pdf
+
+data/
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db

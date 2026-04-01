@@ -1,0 +1,10 @@
+export const OVERTURE_BUILDINGS_ENABLED =
+  process.env.NEXT_PUBLIC_OVERTURE_BUILDINGS_ENABLED !== "false";
+
+export const OVERTURE_AOI_RADIUS_METERS = Number(
+  process.env.NEXT_PUBLIC_OVERTURE_AOI_RADIUS_METERS ?? 700
+);
+
+export const OVERTURE_QUERY_CACHE_TTL_MS = Number(
+  process.env.OVERTURE_QUERY_CACHE_TTL_MS ?? 5 * 60 * 1000
+);

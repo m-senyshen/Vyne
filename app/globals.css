@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #14213d;
+  --panel: rgba(255, 255, 255, 0.9);
+  --panel-border: rgba(20, 33, 61, 0.08);
+  --muted: #5c677d;
+  --accent: #1b6b73;
+  --vyne-surface: #f7f9ff;
+  --vyne-surface-soft: rgba(237, 244, 255, 0.86);
+  --vyne-panel-soft: rgba(255, 255, 255, 0.84);
+  --vyne-panel-strong: rgba(255, 255, 255, 0.94);
+  --vyne-ink: #0d171e;
+  --vyne-deep: #222b33;
+  --vyne-deep-soft: rgba(34, 43, 51, 0.84);
+  --vyne-gold: #ecd07e;
+  --vyne-gold-soft: rgba(236, 208, 126, 0.18);
+  --vyne-shadow: 0 18px 42px rgba(13, 23, 30, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #ffffff;
+  color: var(--foreground);
+  font-family: "Inter", "Segoe UI", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top center, rgba(237, 244, 255, 0.7), transparent 30%),
+    #ffffff;
+}
+
+main {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.vyne-glass-card {
+  background: linear-gradient(180deg, var(--vyne-panel-strong), var(--vyne-panel-soft));
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  box-shadow:
+    0 20px 46px rgba(13, 23, 30, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.vyne-soft-section {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), var(--vyne-surface-soft));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 1px 0 rgba(13, 23, 30, 0.03);
+}
+
+.vyne-dark-card {
+  background:
+    linear-gradient(180deg, rgba(41, 52, 63, 0.92), rgba(18, 27, 36, 0.96)),
+    var(--vyne-deep);
+  box-shadow:
+    0 22px 54px rgba(13, 23, 30, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.vyne-kicker {
+  color: #66768d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.vyne-input {
+  border: 1px solid rgba(20, 33, 61, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 1px 2px rgba(13, 23, 30, 0.04);
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.vyne-input:focus {
+  border-color: rgba(34, 43, 51, 0.24);
+  box-shadow:
+    inset 0 1px 2px rgba(13, 23, 30, 0.04),
+    0 0 0 3px rgba(236, 208, 126, 0.16);
+}
+
+.vyne-pill-dark {
+  border-radius: 9999px;
+  background: rgba(17, 26, 35, 0.94);
+  color: white;
+  transition:
+    transform 160ms ease,
+    filter 160ms ease,
+    background-color 160ms ease;
+}
+
+.vyne-pill-soft {
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #334155;
+  border: 1px solid rgba(20, 33, 61, 0.08);
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.vyne-pill-gold {
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #f6e29f, var(--vyne-gold));
+  color: var(--vyne-ink);
+  box-shadow: 0 10px 24px rgba(236, 208, 126, 0.26);
+  transition:
+    transform 160ms ease,
+    filter 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.vyne-pill-dark:hover,
+.vyne-pill-gold:hover,
+.vyne-pill-soft:hover {
+  transform: translateY(-1px);
+}
+
+.vyne-pill-dark:hover {
+  filter: brightness(1.04);
+}
+
+.vyne-pill-soft:hover {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: rgba(20, 33, 61, 0.14);
+}
+
+.vyne-pill-gold:hover {
+  filter: brightness(1.02);
+  box-shadow: 0 14px 28px rgba(236, 208, 126, 0.3);
+}
+
+.maplibregl-ctrl-group {
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  border-radius: 16px !important;
+  background: rgba(255, 255, 255, 0.84) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 16px 36px rgba(13, 23, 30, 0.16);
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button {
+  background: transparent !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background: rgba(13, 23, 30, 0.04) !important;
+}
+
+.maplibregl-popup-content {
+  border-radius: 18px;
+  box-shadow: 0 18px 38px rgba(13, 23, 30, 0.18);
+}
+
+.sample-property-marker {
+  width: 18px;
+  height: 18px;
+  border: 3px solid white;
+  border-radius: 9999px;
+  background: var(--accent);
+  box-shadow: 0 8px 18px rgba(20, 33, 61, 0.25);
+}
